@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" styleClass="main" stylesheets="@style.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.lqv.quzzapp.PracticeController">
+   <children>
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="Subject" text="Luyện tập" />
+      <TextArea prefHeight="64.0" prefWidth="579.0" />
+      <HBox prefHeight="48.0" prefWidth="579.0" styleClass="main">
+         <children>
+            <ComboBox prefWidth="150.0" />
+            <ComboBox layoutX="10.0" layoutY="10.0" prefWidth="150.0" />
+         </children>
+      </HBox>
+      <Button mnemonicParsing="false" text="Kiểm tra" />
+      <Button layoutX="185.0" layoutY="291.0" mnemonicParsing="false" onAction="#handleQuestionManager" text="Quản lý câu hỏi" />
+   </children>
+</VBox>
