@@ -1,3 +1,5 @@
+com\lqv\service\CategoryServices.class
+com\lqv\utils\jdbcConnector.class
 com\lqv\pojo\level.class
 com\lqv\quzzapp\PrimaryController.class
 com\lqv\quzzapp\SecondaryController.class
@@ -6,4 +8,5 @@ module-info.class
 com\lqv\quzzapp\App.class
 com\lqv\quzzapp\PracticeController.class
 com\lqv\pojo\Category.class
+com\lqv\service\LevelServices.class
 com\lqv\utils\myAlert.class
